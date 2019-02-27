@@ -6,3 +6,16 @@ Om te experimenteren met het Arduino bord hebben we Tinkercad gebruikt (https://
 Tinkercad is de online versie van het zo gehete "Arduino-board". We hebben gekozen om dit te gebruiken omdat we dan niet gelimiteerd zijn tot het fysieke Arduino-board. 
 
 
+
+# **Hoe werken de kruisingen?**
+
+# **Hoe werkt onze code?**
+
+# **Taakverdeling**
+
+* Basisopdracht: Ilan
+* Codeerstijl en Comments: Ilan
+* Wiki: Thomas
+* Pinout: Thomas
+* Issues en taakverdeling: Thomas
+* Commits en beschrijving: Thomas
