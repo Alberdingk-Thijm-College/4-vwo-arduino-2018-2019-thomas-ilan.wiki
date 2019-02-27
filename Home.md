@@ -9,7 +9,7 @@ Tinkercad is de online versie van het zo gehete "Arduino-board". We hebben gekoz
 
 # **Hoe werken de kruisingen?**
 
-# **Hoe werkt onze code?**
+# **Hoe werkt de code?**
 
 # **Taakverdeling**
 
