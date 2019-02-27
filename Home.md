@@ -3,4 +3,6 @@
  Op deze Wiki staat een verslag over ons proces van het maken van de PO. Hierop wordt uitgelegd hoe onze kruisingen werken en hoe onze code werkt. Ook is op deze Wiki de taakverdeling te zien. 
 
 Om te experimenteren met het Arduino bord hebben we Tinkercad gebruikt (https://www.tinkercad.com).
-Tinkercad is de online versie van het zo gehete "Arduino-board". We hebben gekozen om dit te gebruiken omdat we dan niet gelimiteerd zijn tot het fysieke Arduino bord. 
+Tinkercad is de online versie van het zo gehete "Arduino-board". We hebben gekozen om dit te gebruiken omdat we dan niet gelimiteerd zijn tot het fysieke Arduino-board. 
+
+
