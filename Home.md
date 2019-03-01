@@ -16,6 +16,6 @@ Tinkercad is de online versie van het zo gehete "Arduino-board". We hebben gekoz
 * Basisopdracht: Ilan
 * Codeerstijl en Comments: Ilan
 * Wiki: Thomas
-* Pinout: Thomas
+* Pinout: Ilan
 * Issues en taakverdeling: Thomas
 * Commits en beschrijving: Thomas
